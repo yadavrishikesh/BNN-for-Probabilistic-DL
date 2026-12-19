@@ -1,0 +1,15 @@
+name: bnn-course
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - statsmodels
+  - jupyterlab
+  - pip
+  - pip:
+      - tensorflow
+      - tensorflow-probability[tf]
