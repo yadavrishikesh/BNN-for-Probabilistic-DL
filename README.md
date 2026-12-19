@@ -12,7 +12,7 @@ Everything runs in the browser in **Google Colab**: click a badge below, then *R
 
 ## Slides
 
-[**Slides (PDF)**](slides/BNN-for-Probabilistic-DL.pdf) · LaTeX source: [`slides/BNN-for-Probabilistic-DL.tex`](slides/BNN-for-Probabilistic-DL.tex)
+[**Slides (PDF)**](slides/BNN-for-Probabilistic-DL.pdf)
 
 | min | Part |
 |---|---|
@@ -49,14 +49,12 @@ jupyter lab
 ## Repository layout
 
 ```
-slides/        Beamer source (.tex), compiled PDF, shared preamble
-slides/figures make_figures.py (runs notebooks 02 and 03, then draws the figures) and the figures
+slides/        the lecture slides (PDF)
 notebooks/     the Colab notebooks (.ipynb)
 notebooks/src  the same notebooks as plain Python scripts (percent format) + build_notebooks.py
 ```
 
-To rebuild: `python notebooks/src/build_notebooks.py`, `cd slides/figures && python make_figures.py`,
-then `cd slides && latexmk -pdf BNN-for-Probabilistic-DL.tex`.
+To rebuild the notebooks: `python notebooks/src/build_notebooks.py` (scripts → notebooks).
 
 ## Data
 

@@ -1,1 +1,0 @@
-sigma_MAP 0.154; VI sigma 0.177; HMC sigma 0.164

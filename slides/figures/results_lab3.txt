@@ -1,2 +1,0 @@
-CO2: 95% coverage 0.91; epistemic sd 1990 0.38, 2001 1.85
-VaR violations: const 0.0061, nn 0.0121, true 0.0081
