@@ -38,7 +38,7 @@ Each part starts with a large coloured banner; use Colab's table of contents (�
 | 2 · A Bayesian neural network, two ways | prior predictive; MAP; variational inference (Bayes by Backprop); Hamiltonian Monte Carlo with 4 chains and R-hat; aleatoric vs epistemic; calibration | 30 min |
 | 3 · Case studies: climate and finance | Mauna Loa CO₂ forecasting with a probabilistic deep ensemble; 99% Value-at-Risk with a Kupiec test | 10 min + homework |
 
-Run time on a laptop CPU: about 3–4 minutes for the whole notebook (a Colab CPU runtime is similar or a little slower; no GPU needed).
+Run time on a laptop CPU: about 2 minutes for the whole notebook (a Colab CPU runtime is similar or a little slower; no GPU needed).
 The notebook uses TensorFlow, Keras and TensorFlow Probability (pre-installed on Colab; each part installs TFP if missing).
 The BNN code uses plain TensorFlow with `tfp.distributions` and `tfp.mcmc`, so it works with Keras 3
 (it does not use `tfp.layers`, which needs the legacy `tf_keras` package).
