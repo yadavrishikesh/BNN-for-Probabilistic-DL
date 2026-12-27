@@ -56,6 +56,9 @@ plt.plot(theta, posterior.prob(theta), label=f"posterior Beta({a+k:.0f}, {b+n-k:
 plt.xlabel(r"$\theta$ = P(hot chai)"); plt.legend(); plt.title("Posterior = compromise between prior and data"); plt.show()
 print("posterior mean %.3f, 95%% credible interval %s" % (posterior.mean(), np.round(posterior.quantile([0.025, 0.975]).numpy(), 3)))
 
+# %%
+print(theta)
+
 # %% [markdown]
 # **Posterior predictive.** Probability that the *next* cup is hot: average $\theta$ over the posterior,
 # $P(\text{hot})=\mathbb E[\theta\mid k]=(a+k)/(a+b+n)$. The same integral, over millions of weights, is what a Bayesian

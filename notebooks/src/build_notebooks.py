@@ -11,6 +11,9 @@ Each script is written in the "percent" format:
 Each lab script becomes one part of the notebook, introduced by a large coloured banner.
 (build() can still write a single lab as its own notebook if ever needed.)
 Usage:  python3 notebooks/src/build_notebooks.py
+
+Note: the published notebook is also edited and saved directly from Colab (with outputs). Copy any such edits into
+the src/*.py scripts before rebuilding; a rebuild writes the notebook from the scripts and clears saved outputs.
 """
 import json
 import pathlib
